@@ -9,4 +9,4 @@ export const PLAY_LIVE = process.env.NEXT_PUBLIC_PLAY_LIVE === 'true'
 export const SUPPORT_EMAIL = 'support@novarexstudios.com'
 export const CONTACT_EMAIL = SUPPORT_EMAIL
 
-export const PRIVACY_UPDATED = '27 November 2026'
+export const PRIVACY_UPDATED = '30 November 2026'
