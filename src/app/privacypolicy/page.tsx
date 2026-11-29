@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
               'Your encrypted backup. Trex encrypts a copy of your portfolio on your phone and uploads it. We keep the last few versions. The size is padded so it doesn’t show how many holdings you have. We can see that an account exists, its email address, when it last backed up and roughly how large the backup is.',
               'Your backup key, locked with your recovery key. The server holds the backup key only in this locked form. Without your recovery key it is useless.',
               'A copy of your recovery key at Google. If your phone has a screen lock, Trex saves your recovery key in Google’s Block Store, which Google encrypts end to end. Google can’t read it, and neither can we. Without a screen lock, nothing is saved there.',
-              'A sign-in audit log on our server, which records that a sign-in happened.',
+              'A sign-in log on our server. It holds your email address, your account ID and the time of each sign-in and sign-out. It does not hold your internet address. Entries are deleted after 30 days, and all of yours when you delete your account.',
             ]}
           />
           <p>
@@ -92,8 +92,8 @@ export default function PrivacyPolicy() {
         <Sub title="Error reports and feedback">
           <List
             items={[
-              'Error reports, when something fails: an error code, the app version, the phone model and the install ID. Never what you typed or own. We keep them for 30 days.',
-              'Feedback, when you send it: what you typed, the app version and the phone model, and your account ID if you are signed in. A diagnostic file goes only if you attach it, and you can read it first. We keep feedback for up to a year.',
+              'Error reports, when something fails: an error code, the app version, the Android version and the install ID. Never what you typed or own. We keep them for 30 days.',
+              'Feedback, when you send it: what you typed, the app version, the phone model and Android version, and your account ID if you are signed in. An email address goes only if you add one for a reply. A diagnostic file goes only if you attach it, and you can read it first. We keep feedback for up to a year.',
             ]}
           />
         </Sub>
